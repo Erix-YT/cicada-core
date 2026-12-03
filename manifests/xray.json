@@ -1,12 +1,12 @@
 {
-  "name": "Xray (AndroidLibXrayLite) 26.11.26",
+  "name": "Xray (AndroidLibXrayLite) 26.12.2",
   "core": "xray",
-  "version": "26.11.26",
-  "dex": "https://github.com/Erix-YT/cicada-core/releases/download/xray-26.11.26/classes.dex",
+  "version": "26.12.2",
+  "dex": "https://github.com/Erix-YT/cicada-core/releases/download/xray-26.12.2/classes.dex",
   "dex_sha256": "cd984fa9e1df4f74784bba515f1d32c76916196f2271add82c3224c0f892cfa9",
-  "so": "https://github.com/Erix-YT/cicada-core/releases/download/xray-26.11.26/libgojni.so.gz",
-  "so_sha256": "13d1b76469342220936c9bd4ebde0c76e82387d7cff85dbbe4fcaa5b3f17dcd5",
-  "so_raw_sha256": "f6db7384e79f1f6d47d94e268a87327ab254ea770dabf1d562f3b9a63c241ee0",
-  "aar_sha256": "7d428665a2c56f6f9beefe3b18e785af1100cc0dc1da39fbfc0691bff7526859",
-  "source": "https://github.com/2dust/AndroidLibXrayLite/releases/download/v26.11.26/libv2ray.aar"
+  "so": "https://github.com/Erix-YT/cicada-core/releases/download/xray-26.12.2/libgojni.so.gz",
+  "so_sha256": "aaa3af7a006f9cf2bbcac874c4ce8963a6029db1e8e7eebc69587da7ce0878eb",
+  "so_raw_sha256": "447177cbff9b1cdd6bd13603e5fd1619b49983d1feec3a52edac8b982b402c0e",
+  "aar_sha256": "dbee918663f4f84d647de39858a0432af0d0f06de8df52145fe4c60e5fd2d9c2",
+  "source": "https://github.com/2dust/AndroidLibXrayLite/releases/download/v26.12.2/libv2ray.aar"
 }
